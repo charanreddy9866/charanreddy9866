@@ -1,24 +1,26 @@
-
-
-
-
 <h1 align="center">Hi 👋, I'm Charan Reddy Katta</h1>
-<h3 align="center">Database Assistant | Software Developer | Data Analyst</h3>
+<h3 align="center">AI Integration Engineer | Data Engineer | Software Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=Data Analyst+;Software+Developer;Data+Analyst;SQL+%7C+Python+%7C+Power+BI+%7C+AI" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=AI+Integration+%26+Automation;LLMs+%7C+RAG+%7C+REST+APIs;Python+%7C+SQL+%7C+Power+BI" />
 </p>
 
-<img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
-
 ## 💫 About Me
-- 🔭 Currently working as **Data Analyst at Miami Rescue Mission**
-- 🌱 Learning **AWS, System Design, and AI Engineering**
-- 💻 Passionate about **Data Analytics, Database Administration, and Full-Stack Development**
-- 📊 Building projects using **Python, SQL, Power BI, React, and AI**
-- 💬 Ask me about **SQL, Python, Power BI, Database Administration**
+- 🔭 **Data Analyst & AI Integration Engineer at Miami Rescue Mission**: connecting OpenAI APIs to internal documents and data, with RAG and validated AI output
+- 🏗️ Previously built data pipelines (Azure Data Factory, Microsoft Fabric) at **GBCS Group** and production ML at **IBM**
+- 🎓 M.S. Computer Science, NJIT · Microsoft Certified **DP-600** and **PL-300**
+- 🌱 Currently building with **LLM function calling, structured output, and webhooks**
+- 💬 Ask me about **LLM integrations, SQL, Python, data pipelines, Power BI**
 - 📫 Reach me at **kcharanreddy2407@gmail.com**
-- ⚡ Fun fact: **I enjoy turning raw data into business insights.**
+
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [AI Fitness Coach](https://github.com/charanreddy9866/Fitness-Coach) | Discord bot that connects an LLM to a PostgreSQL database for personalized plans. Every metric is calculated in code, not by the AI | Node.js, Groq Llama 3.1, Supabase, Railway |
+| [Fitness Coach Dashboard](https://github.com/charanreddy9866/fitness-coach-dashboard) | Live React dashboard with Discord OAuth login · [view live](https://fitness-coach-dashboard.vercel.app) | React, Supabase, Recharts, Vercel |
+| [E-Commerce Sales Analytics](https://github.com/charanreddy9866/Ecommerce-sales-analytics) | 25K-order sales model with automated data-quality checks and a leadership dashboard | SQL, Python, DuckDB |
+| [Tikkana AI](https://github.com/charanreddy9866/Tikkana-AI) | PDF upload and text extraction feeding an LLM chat service | Python, FastAPI, OpenAI, Next.js |
 
 ## 🌐 Connect With Me
 <p align="left">
@@ -28,43 +30,27 @@
 <a href="mailto:kcharanreddy2407@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail" />
 </a>
-<a href="https://github.com/kcharanreddy2407">
+<a href="https://github.com/charanreddy9866">
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
 </p>
 
 ## 💻 Tech Stack
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css,react,nodejs,django,fastapi,docker,aws,azure,git,github,mysql,postgres,mongodb" />
+<img src="https://skillicons.dev/icons?i=python,javascript,nodejs,react,fastapi,java,postgres,mysql,mongodb,docker,aws,azure,git,github" />
 </p>
 
+### 🤖 AI & Integration
+- OpenAI API, LLMs, RAG, Embeddings, Prompt Engineering
+- REST APIs, OAuth, Secrets Management (Azure Key Vault, AWS Secrets Manager)
+
 ### 📊 Data & BI Tools
-- SQL Server
-- Oracle
-- Power BI
-- Tableau
-- Excel
-- Salesforce
-- Blackbaud Raiser's Edge NXT
+- SQL Server · PostgreSQL · Oracle
+- Azure Data Factory · Microsoft Fabric
+- Power BI · Tableau · Excel
+- Salesforce · Blackbaud Raiser's Edge NXT
 
-# 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=charanreddy9866&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=charanreddy9866&theme=radical&hide_border=false)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=charanreddy9866&theme=radical&hide_border=false&layout=compact)
-
-# 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=charanreddy9866&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-# 📈 Contribution Graph
-[![Charan's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=charanreddy9866&theme=radical)](https://github.com/kcharanreddy2407)
-
-# 👀 Profile Views
-![](https://komarev.com/ghpvc/?username=charanreddy9866&label=Profile%20Views&color=blueviolet&style=flat)
-
-# ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-# 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=charanreddy9866&limit=5&theme=radical&combine_all_yearly_contributions=true)
+## 📊 GitHub Stats
+<p align="left">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=charanreddy9866&theme=radical&layout=compact" />
+</p>
