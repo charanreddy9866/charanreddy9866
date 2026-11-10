@@ -8,7 +8,7 @@
 ## 💫 About Me
 - 🔭 **Data Analyst & AI Integration Engineer at Miami Rescue Mission**: connecting OpenAI APIs to internal documents and data, with RAG and validated AI output
 - 🏗️ Previously built data pipelines (Azure Data Factory, Microsoft Fabric) at **GBCS Group** and production ML at **IBM**
-- 🎓 M.S. Computer Science, NJIT · Microsoft Certified **DP-600** and **PL-300**
+- 🎓 M.S. Computer Science, NJIT · Bachelor's in Computer Science, JNTUH
 - 🌱 Currently building with **LLM function calling, structured output, and webhooks**
 - 💬 Ask me about **LLM integrations, SQL, Python, data pipelines, Power BI**
 - 📫 Reach me at **kcharanreddy2407@gmail.com**
